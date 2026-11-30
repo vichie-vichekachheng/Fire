@@ -13,7 +13,6 @@
 </head>
 
 <body>
-  <!-- Header and Navigation Bar -->
   <header>
     <nav class="navbar">
       <div class="nav-items">
@@ -56,18 +55,17 @@
   <!-- Main Content -->
   <main class="contact-page">
 
-    <!-- Page Title Banner -->
+    <!-- Banner -->
     <section class="page-banner">
       <span>GET IN TOUCH!</span>
       <h1>Contact Us</h1>
-      <p>Have a question, feedback, or want to reserve a table for an event? Send us a message below!</p>
     </section>
 
     <!-- Contact Information & Contact Form -->
     <section class="contact-wrapper">
       <div class="contact-grid">
 
-        <!-- Left Column: Restaurant Info -->
+        <!-- Left Column: Contact Info -->
         <div class="info-box">
           <h2>Visit FireBowl!</h2>
           <p class="info-subtitle">We are open every day and happy to serve you fresh, hot Malatang.</p>
@@ -114,17 +112,17 @@
               <legend>Customer Details</legend>
 
               <div class="input-group">
-                <label for="fullname">Full Name *</label>
+                <label for="fullname">Full Name <span style="color: red;">*</span></label>
                 <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
               </div>
 
               <div class="input-group">
-                <label for="email">Email Address *</label>
+                <label for="email">Email Address <span style="color: red;">*</span></label>
                 <input type="email" id="email" name="email" placeholder="Enter your email" required>
               </div>
 
               <div class="input-group">
-                <label for="topic">Reason for Contact</label>
+                <label for="topic">Subject <span style="color: red;">*</span></label>
                 <select id="topic" name="topic">
                   <option value="general">General Question</option>
                   <option value="event">Event / Table Reservation</option>
@@ -133,7 +131,7 @@
               </div>
 
               <div class="input-group">
-                <label for="message">Message *</label>
+                <label for="message">Message <span style="color: red;">*</span></label>
                 <textarea id="message" name="message" rows="4" placeholder="Write your message here..."
                   required></textarea>
               </div>
@@ -146,9 +144,33 @@
       </div>
     </section>
 
+    <!-- FAQ section -->
+    <section class="faq">
+      <h1>FAQs</h1>
+      <details class="faq-question">
+        <summary>How many spice levels are there?</summary>
+        <div class="faq-answer">
+          <p>There are 5 levels of spice. Customer can choose according to preferences. There is also a non-spicy option
+            as well.</p>
+        </div>
+      </details>
+      <details class="faq-question">
+        <summary>Are there private rooms for group reservation?</summary>
+        <div class="faq-answer">
+          <p>Yes, private rooms are available for a group of 10 people and above. We also offer karaoke as well.</p>
+        </div>
+      </details>
+      <details class="faq-question">
+        <summary>What is the price range for the menu?</summary>
+        <div class="faq-answer">
+          <p>Our menu is ranging from $1 to $15. We offer 5% discount for students and staff by just showing your ID
+            card!</p>
+        </div>
+      </details>
+    </section>
+
   </main>
 
-  <!-- Footer -->
   <footer class="footer">
     <div class="footer-container">
 
@@ -195,7 +217,7 @@
     </div>
   </footer>
 
-  <!-- Simple JavaScript for Form Submission -->
+  <!--JavaScript for Form Submission -->
   <script>
     function submitMessage(event) {
       event.preventDefault();
